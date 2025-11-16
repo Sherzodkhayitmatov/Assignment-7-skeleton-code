@@ -2,11 +2,9 @@ name: Node.js CI
 
 on:
   push:
-    branches:
-      - main
-      - master
-      - ci-branch
+    branches: [ "main" ]
   pull_request:
+    branches: [ "main" ]
 
 jobs:
   build:
@@ -27,5 +25,5 @@ jobs:
       - name: Run ESLint
         run: npm run lint
 
-      - name: Run Tests
+      - name: Run tests
         run: npm test
